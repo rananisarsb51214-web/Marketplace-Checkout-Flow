@@ -1,0 +1,5 @@
+{
+  "name": "Marketplace Checkout Flow",
+  "description": "A frontend React application simulating a marketplace order processing and checkout flow, inspired by the provided backend logic.",
+  "requestFramePermissions": []
+}
